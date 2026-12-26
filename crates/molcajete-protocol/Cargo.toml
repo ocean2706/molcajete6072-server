@@ -1,0 +1,8 @@
+[package]
+name = "molcajete-protocol"
+version = "0.1.0"
+edition = "2021"
+description = "Guacamole wire protocol parser and serializer for Molcajete"
+license = "Apache-2.0"
+
+[dependencies]

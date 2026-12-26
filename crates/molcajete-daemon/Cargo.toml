@@ -1,0 +1,9 @@
+[package]
+name = "molcajete-daemon"
+version = "0.1.0"
+edition = "2021"
+description = "Molcajete guacd replacement daemon"
+license = "Apache-2.0"
+
+[dependencies]
+molcajete-protocol = { path = "../molcajete-protocol" }
